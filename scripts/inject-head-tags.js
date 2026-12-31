@@ -64,6 +64,11 @@ function buildHeadBlock(page) {
   return [
     '<!-- dynamic-head:start -->',
     `  <base href="${site.base_url}">`,
+    ...(page.route === '/'
+      ? [
+          '  <link rel="preload" as="image" href="/assets/images/index-background.webp">',
+        ]
+      : []),
     ...(page.canonical === false
       ? []
       : [`  <link rel="canonical" href="${canonical}">`]),
