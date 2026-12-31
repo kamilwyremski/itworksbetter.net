@@ -1,7 +1,7 @@
 ---
 title: Projects of Web Applications - IT Works Better
 url: https://itworksbetter.net/projects
-updated: 2026-11-10
+updated: 2026-12-31
 sources:
   - app/templates/projects.hbs
   - public/api/projects.json

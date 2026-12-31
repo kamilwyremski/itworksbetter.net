@@ -25,6 +25,15 @@ module.exports = function (defaults) {
     minifyJS: {
       enabled: true,
     },
+    autoImport: {
+      webpack: {
+        output: {
+          environment: {
+            templateLiteral: false,
+          },
+        },
+      },
+    },
   });
   return app.toTree();
 };

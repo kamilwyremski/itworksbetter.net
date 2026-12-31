@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy - IT Works Better
 url: https://itworksbetter.net/privacy-policy
-updated: 2026-11-10
+updated: 2026-12-31
 sources:
   - app/templates/privacy-policy.hbs
 licence: All rights reserved
@@ -10,203 +10,167 @@ licence: All rights reserved
 
 ## General
 
-- At IT Works Better, accessible from itworksbetter.net and all his
+- At IT Works Better, accessible from itworksbetter.net and all its
 subdomains, one of our main priorities is the privacy of our visitors.
-This Privacy Policy document contains types of information that is
-collected and recorded by IT Works Better Kamil Wyremski VAT
-PL7891708358 and how we use it.
+This Privacy Policy explains what types of information are collected
+and processed by the Data Controller, IT Works Better Kamil Wyremski
+(VAT PL7891708358), and how we use it.
 
 - If you have additional questions or require more information about
-our Privacy Policy, do not hesitate to contact us:
-[info@itworsbetter.net](mailto:info@itworsbetter.net)
+our Privacy Policy, please contact us at:
+[info@itworksbetter.net](mailto:info@itworksbetter.net)
 
 - This Privacy Policy applies only to our online activities and is
-valid for visitors to our website with regards to the information that
-they shared and/or collect in IT Works Better. This policy is not
-applicable to any information collected offline or via channels other
-than this website.
-
-## Consent
-
-By using our website, you hereby consent to our Privacy Policy and
-agree to its terms.
+valid for visitors to our website with regard to the information that
+they share and/or that is collected on itworksbetter.net and its
+subdomains. This policy does not apply to any information collected
+offline or via channels other than this website.
 
 ## Information we collect
 
 - The personal information that you are asked to provide, and the
 reasons why you are asked to provide it, will be made clear to you at
-the point we ask you to provide your personal information.
+the point we ask you to provide it.
 
-- If you contact us directly, we may receive additional information
-about you such as your name, email address, phone number, the contents
-of the message and/or attachments you may send us, and any other
-information you may choose to provide.
+- If you contact us directly, we may receive information about you
+such as your name, email address, phone number, the contents of the
+message and/or attachments you send us, and any other information you
+choose to provide.
 
-- When you register for an Account, we may ask for your contact
-information, including items such as name, company name, address,
-email address, and telephone number.
+- When you register for an account on one of our subdomains (such as
+our online shop), we may ask for your contact and billing information,
+including items such as name, company name, address, VAT number, email
+address, and telephone number.
 
-## How we use your information
+## How we use your information and legal bases
 
-We use the information we collect in various ways, including to:
+We process the information we collect in accordance with the GDPR on
+the following legal bases:
 
-- Provide, operate, and maintain our website
+- Performance of a contract or steps prior to entering into a contract
+(Art. 6(1)(b) GDPR) — to respond to your inquiries, provide our
+services, operate accounts, and fulfill orders.
 
-- Improve, personalize, and expand our website
+- Compliance with legal obligations (Art. 6(1)(c) GDPR) — for
+accounting, invoicing, and tax reporting where applicable.
 
-- Understand and analyze how you use our website
+- Our legitimate interests (Art. 6(1)(f) GDPR) — to provide, operate,
+maintain, and secure our website, improve our services, and prevent
+fraud or abuse.
 
-- Develop new products, services, features, and functionality
+- Your consent (Art. 6(1)(a) GDPR) — where explicitly requested and
+granted, which you may withdraw at any time without affecting the
+lawfulness of prior processing.
 
-- Communicate with you, either directly or through one of our
-partners, including for customer service, to provide you with updates
-and other information relating to the website, and for marketing and
-promotional purposes
+## Data retention
 
-- Send you emails
-
-- Find and prevent fraud
+We retain personal data only for as long as necessary for the purposes
+for which it was collected: inquiry correspondence is kept for the time
+needed to handle your request and protect against potential claims;
+account data is kept until the account is deleted; billing and tax
+records are retained for the period required by Polish law (typically 5
+years from the end of the tax year).
 
 ## Log Files
 
-IT Works Better follows a standard procedure of using log files. These
-files log visitors when they visit websites. All hosting companies do
-this and a part of hosting services' analytics. The information
-collected by log files include internet protocol (IP) addresses, browser
-type, Internet Service Provider (ISP), date and time stamp,
-referring/exit pages, and possibly the number of clicks. These are not
-linked to any information that is personally identifiable. The purpose
-of the information is for analyzing trends, administering the site,
-tracking users' movement on the website, and gathering demographic
-information.
+IT Works Better follows a standard procedure of using server log files.
+These files log visitors when they visit websites, which is standard
+practice for hosting providers. The information collected by log files
+includes Internet Protocol (IP) addresses, browser type, Internet
+Service Provider (ISP), date and time stamp, and referring/exit pages.
+This data is used for administering the site, ensuring security, and
+diagnosing technical issues, and is not combined with other personally
+identifiable information.
 
-## Cookies and Web Beacons
+## Cookies
 
-Some our subdomains uses 'cookies'. These cookies are used to store
-information including visitors' preferences, and the pages on the
-website that the visitor accessed or visited. The information is used to
-optimize the users' experience by customizing our web page content based
-on visitors' browser type and/or other information.
+- Some of our subdomains use cookies to store necessary technical
+information such as session state, user preferences, or shopping cart
+contents in order to provide and optimize website functionality.
 
-## Google DoubleClick DART Cookie
+- We do not use third-party advertising networks (such as Google
+AdSense) or advertising tracking cookies on this website.
 
-Google is one of a third-party vendor on our site. It also uses
-cookies, known as DART cookies, to serve ads to our site visitors based
-upon their visit to sites on the internet. However, visitors may choose
-to decline the use of DART cookies by visiting the Google ad and content
-network Privacy Policy at the following URL –
-[https://policies.google.com/technologies/ads](https://policies.google.com/technologies/ads)
+- You can choose to disable or delete cookies through your individual
+browser settings. Detailed information about cookie management is
+available on your browser provider's website.
 
-## Advertising Partners Privacy Policies
+## External Websites
 
-- You may consult this list to find the Privacy Policy for each of the
-advertising partners of IT Works Better.
-
-- Third-party ad servers or ad networks uses technologies like
-cookies, JavaScript, or Web Beacons that are used in their respective
-advertisements and links that appear on IT Works Better, which are
-sent directly to users' browser. They automatically receive your IP
-address when this occurs. These technologies are used to measure the
-effectiveness of their advertising campaigns and/or to personalize the
-advertising content that you see on websites that you visit.
-
-- Note that IT Works Better has no access to or control over these
-cookies that are used by third-party advertisers.
-
-## Third Party Privacy Policies
-
-- IT Works Better's Privacy Policy does not apply to other advertisers
-or websites. Thus, we are advising you to consult the respective
-Privacy Policies of these third-party ad servers for more detailed
-information. It may include their practices and instructions about how
-to opt-out of certain options.
-
-- You can choose to disable cookies through your individual browser
-options. To know more detailed information about cookie management
-with specific web browsers, it can be found at the browsers'
-respective websites.
-
-## CCPA Privacy Rights (Do Not Sell My Personal Information)
-
-- Under the CCPA, among other rights, California consumers have the
-right to:
-
-- Request that a business that collects a consumer's personal data
-disclose the categories and specific pieces of personal data that a
-business has collected about consumers.
-
-- Request that a business delete any personal data about the consumer
-that a business has collected.
-
-- Request that a business that sells a consumer's personal data, not
-sell the consumer's personal data.
-
-- If you make a request, we have one month to respond to you. If you
-would like to exercise any of these rights, please contact us.
+IT Works Better's Privacy Policy does not apply to external websites
+linked from our site. We advise you to consult the respective Privacy
+Policies of any third-party websites you visit for more detailed
+information about their practices.
 
 ## GDPR Data Protection Rights
 
-We would like to make sure you are fully aware of all of your data
-protection rights. Every user is entitled to the following:
+Under the General Data Protection Regulation (GDPR), every user is
+entitled to the following rights:
 
-- The right to access – You have the right to request copies of your
-personal data. We may charge you a small fee for this service.
+- The right to access – You have the right to request confirmation of
+whether we process your personal data and to receive a free copy of
+your personal data.
 
 - The right to rectification – You have the right to request that we
-correct any information you believe is inaccurate. You also have the
-right to request that we complete the information you believe is
-incomplete.
+correct any information you believe is inaccurate or complete
+information you believe is incomplete.
 
 - The right to erasure – You have the right to request that we erase
-your personal data, under certain conditions.
+your personal data, under the conditions set out in Art. 17 GDPR.
 
 - The right to restrict processing – You have the right to request
 that we restrict the processing of your personal data, under certain
 conditions.
 
 - The right to object to processing – You have the right to object to
-our processing of your personal data, under certain conditions.
+our processing of your personal data based on legitimate interests,
+under certain conditions.
 
 - The right to data portability – You have the right to request that
-we transfer the data that we have collected to another organization,
-or directly to you, under certain conditions.
+we transfer the data we have collected to another organization, or
+directly to you, under certain conditions.
 
-- If you make a request, we have one month to respond to you. If you
-would like to exercise any of these rights, please contact us.
+- The right to lodge a complaint – You have the right to lodge a
+complaint with a supervisory authority, in particular in Poland with
+the President of the Personal Data Protection Office (UODO,
+[https://uodo.gov.pl/](https://uodo.gov.pl/)).
+
+If you make a request, we have one month to respond to you. If you
+would like to exercise any of these rights, please contact us at
+[info@itworksbetter.net](mailto:info@itworksbetter.net).
 
 ## Children's Information
 
-- Another part of our priority is adding protection for children while
-using the internet. We encourage parents and guardians to observe,
-participate in, and/or monitor and guide their online activity.
-
-- IT Works Better does not knowingly collect any Personal Identifiable
-Information from children under the age of 13. If you think that your
-child provided this kind of information on our website, we strongly
-encourage you to contact us immediately and we will do our best
-efforts to promptly remove such information from our records.
+IT Works Better does not knowingly collect any personally identifiable
+information from children under the age of 16 (or the applicable age of
+digital consent in your jurisdiction). If you believe that your child
+provided this kind of information on our website, please contact us
+immediately and we will promptly remove such information from our
+records.
 
 ## Hosting
 
-- The website is hosted (technically maintained) on the operator's
-server: cybefolks.pl
+- The website is hosted (technically maintained) on servers operated
+by cyberfolks.pl.
 
-- Hosting company registration data: H88 S.A. based in Poznań,
-Franklin Roosevelt 22, 60-829 Poznań, entered into the National Court
-Register by the District Court Poznań - Nowe Miasto and Wilda in
-Poznań, Department VIII Commercial of the National Court Register
-under KRS number 0000612359, REGON 364261632, NIP 7822622168, capital
-share PLN 215 228 fully paid up.
+- Hosting provider details: cyber_Folks S.A., based in Poznań, ul.
+Wierzbięcice 1B, 61-569 Poznań, Poland, entered into the Register of
+Entrepreneurs of the National Court Register by the District Court
+Poznań – Nowe Miasto i Wilda in Poznań, VIII Commercial Division of
+the National Court Register under KRS number 0000685595, REGON
+367731587, NIP 7792467259.
 
 - At
-[
-https://cyberfolks.pl/
-](https://cyberfolks.pl/)
-you can learn more about hosting and check the privacy policy of the
-hosting company.
+[https://cyberfolks.pl/](https://cyberfolks.pl/)
+you can learn more about hosting and review the privacy policy of the
+hosting provider.
 
 ## Deletion of Personal Data
 
-You can request the deletion of your personal data at any time by sending an email from your email address to [info@itworsbetter.net](mailto:info@itworsbetter.net).
+You can request the deletion of your personal data at any time by
+sending an email from your email address to
+[info@itworksbetter.net](mailto:info@itworksbetter.net).
 
-Your data will be removed from the database in accordance with the laws applicable in Poland within 48 hours.
+Your data will be removed promptly (typically within 48 hours), except
+where retention is required by applicable Polish law (such as tax or
+accounting regulations).
